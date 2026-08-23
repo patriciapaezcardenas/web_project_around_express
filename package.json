@@ -1,0 +1,20 @@
+{
+  "name": "web_project_around_express",
+  "version": "1.0.0",
+  "description": "Proyecto sprint 16",
+  "homepage": "https://github.com/patriciapaezcardenas/web_project_around_express#readme",
+  "bugs": {
+    "url": "https://github.com/patriciapaezcardenas/web_project_around_express/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patriciapaezcardenas/web_project_around_express.git"
+  },
+  "license": "ISC",
+  "author": "Patricia Paez",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
