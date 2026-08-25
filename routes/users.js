@@ -1,7 +1,8 @@
 const fs = require('fs');
 
 module.exports.readUsersFile = (filepath, callback) => {
-  fs.readFile(filepath,
+  fs.readFile(
+    filepath,
     { encoding: 'utf8' },
     (err, data) => {
       if (err) {
@@ -9,5 +10,6 @@ module.exports.readUsersFile = (filepath, callback) => {
       }
       const users = JSON.parse(data);
       return callback(users, null);
-    });
+    },
+  );
 };

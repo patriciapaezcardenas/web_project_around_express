@@ -1,1 +1,6 @@
- El nombre del proyecto Una descripción del proyecto y su funcionalidad Una descripción de las tecnologías y técnicas utilizadas 1 Proyecto 15. Lista de comprobación Imágenes, GIFs, o capturas de pantalla que detallen las características del proyecto (altamente recomendado). Un video de demostración de tu proyecto (altamente recomendado).
+Web Project Around Express
+Creación de rutas api con el framework express.
+
+GET /users
+GET /users/Id
+GET /cards
