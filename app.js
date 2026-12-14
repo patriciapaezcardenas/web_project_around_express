@@ -1,8 +1,8 @@
 const express = require('express');
 const path = require('path');
 
-const { readUsersFile } = require('./routes/users.js');
-const { readCardsFile } = require('./routes/cards.js');
+const { readUsersFile } = require('./routes/users');
+const { readCardsFile } = require('./routes/cards');
 
 // detecta el puerto 3000
 const { PORT = 3000 } = process.env;
