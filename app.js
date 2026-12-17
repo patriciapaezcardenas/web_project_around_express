@@ -20,7 +20,7 @@ const cardsFilePath = path.join(__dirname, 'data', 'cards.json');
 app.get('/users', (req, res) => {
   readUsersFile(usersFilePath, (users, err) => {
     if (err) {
-      res.status(500).json('Error reading users file');
+      res.status(500).json({ message: 'Error reading users file' });
       return;
     }
     res.status(200).json(users);
